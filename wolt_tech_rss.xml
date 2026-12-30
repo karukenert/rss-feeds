@@ -2,13 +2,13 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Wolt Tech Blog</title>
-    <link>https://careers.wolt.com/en/blog?category=tech</link>
-    <description>Latest tech posts from the Wolt careers blog</description>
+    <link>https://careers.wolt.com/en/blog?category=tech&amp;category=security&amp;category=engineering&amp;category=product&amp;category=talks&amp;category=design</link>
+    <description>Latest posts from the Wolt careers blog (tech, security, engineering, product, talks, design)</description>
     <atom:link href="https://raw.githubusercontent.com/karukenert/anthropic-rss-feed/main/wolt_tech_rss.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:39:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:49:07 +0000</lastBuildDate>
     <item>
       <title>Source Maps in Production: Secure Debugging on Wolt.com</title>
       <link>https://careers.wolt.com/en/blog/tech/source-maps-in-production</link>
@@ -115,11 +115,32 @@
       <pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Rewriting her career: Paula’s journey from customer support to software engineering</title>
+      <link>https://careers.wolt.com/en/blog/our-people/paula-career-switch-software-engineer-wolt</link>
+      <description>Rewriting her career: Paula’s journey from customer support to software engineering (by Paula Rynty)</description>
+      <guid isPermaLink="true">https://careers.wolt.com/en/blog/our-people/paula-career-switch-software-engineer-wolt</guid>
+      <pubDate>Tue, 16 Dec 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Migrating to Swift 6 The Stupid Way</title>
       <link>https://www.youtube.com/watch?v=jtEmcFeCk60</link>
       <description>Migrating to Swift 6 The Stupid Way (by Dag Ågren - Staff Engineer)</description>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=jtEmcFeCk60</guid>
       <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Design Your Portfolio Like a Product: Lessons from Wolt’s Tracy Tan</title>
+      <link>https://careers.wolt.com/en/blog/design/design-portfolio-tips-wolt-tracy-tan</link>
+      <description>Design Your Portfolio Like a Product: Lessons from Wolt’s Tracy Tan</description>
+      <guid isPermaLink="true">https://careers.wolt.com/en/blog/design/design-portfolio-tips-wolt-tracy-tan</guid>
+      <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Search and enjoy: meet Wolt’s Machine Learning Engineer Sowmya</title>
+      <link>https://careers.wolt.com/en/blog/our-people/machine-learning-engineer-sowmya-wolt</link>
+      <description>Search and enjoy: meet Wolt’s Machine Learning Engineer Sowmya</description>
+      <guid isPermaLink="true">https://careers.wolt.com/en/blog/our-people/machine-learning-engineer-sowmya-wolt</guid>
+      <pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>“How can I help?” – Technical Support Specialist Juri’s extraordinary nine-year ride at Wolt</title>
@@ -185,6 +206,13 @@
       <pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Wolt Engineering</title>
+      <link>https://careers.wolt.com/en/wolt-engineering</link>
+      <description>Wolt Engineering</description>
+      <guid isPermaLink="true">https://careers.wolt.com/en/wolt-engineering</guid>
+      <pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>A conversation with Stanley Wood, VP, Head of Design</title>
       <link>https://careers.wolt.com/en/blog/tech/stanley-vp-product-design</link>
       <description>A conversation with Stanley Wood, VP, Head of Design</description>
@@ -241,6 +269,13 @@
       <pubDate>Thu, 10 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Scala in the Frontend</title>
+      <link>https://youtu.be/1eCMDo5lajc?si=6smuNTWqxOfoKq6y</link>
+      <description>Scala in the Frontend (by Thomas Alexandre, Software Engineer)</description>
+      <guid isPermaLink="true">https://youtu.be/1eCMDo5lajc?si=6smuNTWqxOfoKq6y</guid>
+      <pubDate>Mon, 23 Sep 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Streaming Personalized Content on First Load at Wolt.com</title>
       <link>https://careers.wolt.com/en/blog/tech/streaming-personalized-content-on-first-load-at-wolt-com</link>
       <description>Streaming Personalized Content on First Load at Wolt.com (by Tero Laitinen)</description>
@@ -248,11 +283,53 @@
       <pubDate>Mon, 09 Sep 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>What It’s Like to Be a Flutter Competence Lead in a Scaling Company</title>
+      <link>https://www.youtube.com/watch?v=tsYWZx7l5BI</link>
+      <description>What It’s Like to Be a Flutter Competence Lead in a Scaling Company (by Cagatay Ulusoy - Staff Engineer)</description>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=tsYWZx7l5BI</guid>
+      <pubDate>Sat, 31 Aug 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Diamond Problem In Reactive Streams And How To Deal With It</title>
+      <link>https://youtu.be/6jUaCT3Fkmg?si=5SYZsAVy3RhqsZgR</link>
+      <description>The Diamond Problem In Reactive Streams And How To Deal With It (by Dag Ågren, Staff Engineer)</description>
+      <guid isPermaLink="true">https://youtu.be/6jUaCT3Fkmg?si=5SYZsAVy3RhqsZgR</guid>
+      <pubDate>Fri, 23 Aug 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Kafka Connect: Bridging Your Data</title>
       <link>https://youtu.be/EGWn5nKtQHM?si=ORjTVcaCW5Lta7dk</link>
       <description>Kafka Connect: Bridging Your Data (by Tatiana Koroleva, Staff Engineer at Wolt)</description>
       <guid isPermaLink="true">https://youtu.be/EGWn5nKtQHM?si=ORjTVcaCW5Lta7dk</guid>
       <pubDate>Mon, 05 Aug 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The State of Flutter in 2024 Trends and Use at Wolt</title>
+      <link>https://youtu.be/kjdEP8Dup8E?si=dEfONK0CiBO43721</link>
+      <description>The State of Flutter in 2024 Trends and Use at Wolt (by Cagatay Ulusoy, Flutter Competence Lead at Wolt)</description>
+      <guid isPermaLink="true">https://youtu.be/kjdEP8Dup8E?si=dEfONK0CiBO43721</guid>
+      <pubDate>Wed, 31 Jul 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A 1000 foot perspective of a career in Android</title>
+      <link>https://youtu.be/KiM0fMAkons?si=MQDOxDkCJK-pmRIm</link>
+      <description>A 1000 foot perspective of a career in Android (by Kimbo Hang, Software Engineer at Wolt)</description>
+      <guid isPermaLink="true">https://youtu.be/KiM0fMAkons?si=MQDOxDkCJK-pmRIm</guid>
+      <pubDate>Tue, 30 Jul 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Magic di: elevating Python with dependency injector</title>
+      <link>https://youtu.be/yMrcLhW7vcQ?si=QgG0YU6qk4xRCVT7</link>
+      <description>Introducing Magic di: elevating Python with dependency injector (by Nikita Zavadin, Software Engineer at Wolt)</description>
+      <guid isPermaLink="true">https://youtu.be/yMrcLhW7vcQ?si=QgG0YU6qk4xRCVT7</guid>
+      <pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Design Days 2024: Magic through Delight</title>
+      <link>https://careers.wolt.com/en/blog/design/design-days-2024-magic-through-delight</link>
+      <description>Design Days 2024: Magic through Delight (by Stefanus Sunarja)</description>
+      <guid isPermaLink="true">https://careers.wolt.com/en/blog/design/design-days-2024-magic-through-delight</guid>
+      <pubDate>Tue, 09 Jul 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Transparency at Wolt</title>
@@ -281,83 +358,6 @@
       <description>How our engineering teams prepare for                                                                                                               scalability events at Wolt (by Ibbad Hafeez)</description>
       <guid isPermaLink="true">https://careers.wolt.com/en/blog/tech/prepare-for-scalability-events-at-wolt</guid>
       <pubDate>Thu, 21 Mar 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clara Bessiere: Nice people finish first</title>
-      <link>https://careers.wolt.com/en/blog/our-people/clara-bessiere-nice-people-finish-first</link>
-      <description>Clara Bessiere: Nice people finish first</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/our-people/clara-bessiere-nice-people-finish-first</guid>
-      <pubDate>Fri, 08 Mar 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wolt Tech Talks Podcast #8: Career Kickstart with Wolt’s Engineering Internship</title>
-      <link>https://youtu.be/EGUKQdDHpLM?si=7pq7tQPsA_jFUntr</link>
-      <description>Wolt Tech Talks Podcast #8: Career Kickstart with Wolt’s Engineering Internship (by Wolt Tech Talks Podcast)</description>
-      <guid isPermaLink="true">https://youtu.be/EGUKQdDHpLM?si=7pq7tQPsA_jFUntr</guid>
-      <pubDate>Thu, 18 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>On-Call at Scale: How we do on-call engineering at Wolt</title>
-      <link>https://careers.wolt.com/en/blog/tech/on-call-at-scale-how-we-do-on-call-engineering-at-wolt</link>
-      <description>On-Call at Scale: How we do on-call engineering at Wolt (by Ibbad Hafeez &amp; Helena Anttila)</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/tech/on-call-at-scale-how-we-do-on-call-engineering-at-wolt</guid>
-      <pubDate>Tue, 16 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How we do Quality Assistance in practice, the Wolt way</title>
-      <link>https://careers.wolt.com/en/blog/tech/quality-assistance-in-practice</link>
-      <description>How we do Quality Assistance in practice, the Wolt way (by Untamo Hirvonen, Mikko Vaha)</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/tech/quality-assistance-in-practice</guid>
-      <pubDate>Wed, 03 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How we do Quality Assistance at Wolt</title>
-      <link>https://careers.wolt.com/en/blog/tech/quality-assistance-at-wolt</link>
-      <description>How we do Quality Assistance at Wolt (by Untamo Hirvonen, Mikko Vaha)</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/tech/quality-assistance-at-wolt</guid>
-      <pubDate>Wed, 03 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wolt + MongoDB Atlas: building a platform for the delivery of (almost) everything</title>
-      <link>https://www.youtube.com/watch?v=VXlMzNZxI-0&amp;list=PL4RCxklHWZ9uPz7rIHBrvQki1RhEFNgfr&amp;index=3</link>
-      <description>Wolt + MongoDB Atlas: building a platform for the delivery of (almost) everything (by Niilo Säämänen, CTO and Sobit Akhmedov, Staff Engineer)</description>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=VXlMzNZxI-0&amp;list=PL4RCxklHWZ9uPz7rIHBrvQki1RhEFNgfr&amp;index=3</guid>
-      <pubDate>Fri, 22 Dec 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wolt scales their delivery platform with MongoDB Atlas</title>
-      <link>https://www.mongodb.com/customers/wolt?utm_campaign=employeeadvocacy&amp;utm_source=employee-advocacy&amp;utm_medium=organic_social</link>
-      <description>Wolt scales their delivery platform with MongoDB Atlas (by Sobit Akhmedov, Staff Engineer, Wolt)</description>
-      <guid isPermaLink="true">https://www.mongodb.com/customers/wolt?utm_campaign=employeeadvocacy&amp;utm_source=employee-advocacy&amp;utm_medium=organic_social</guid>
-      <pubDate>Fri, 22 Dec 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wolt Tech Talks Podcast #7 : Speeding Up the Delivery of High Quality ML Products at Wolt</title>
-      <link>https://www.youtube.com/watch?v=iLxdhSVecdk&amp;t=462s</link>
-      <description>Wolt Tech Talks Podcast #7 : Speeding Up the Delivery of High Quality ML Products at Wolt (by Wolt Tech Talks Podcast)</description>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=iLxdhSVecdk&amp;t=462s</guid>
-      <pubDate>Wed, 22 Nov 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to organize a great tech meetup</title>
-      <link>https://careers.wolt.com/en/blog/tech/how-to-organize-a-great-tech-meetup</link>
-      <description>How to organize a great tech meetup (by Stephen Batifol)</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/tech/how-to-organize-a-great-tech-meetup</guid>
-      <pubDate>Mon, 20 Nov 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>From forecasts to improved ads, hear what our software engineering interns have been up to</title>
-      <link>https://careers.wolt.com/en/blog/tech/software-engineering-interns</link>
-      <description>From forecasts to improved ads, hear what our software engineering interns have been up to</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/tech/software-engineering-interns</guid>
-      <pubDate>Tue, 14 Nov 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using Causal Inference for Offline Campaign Analysis Measurement</title>
-      <link>https://careers.wolt.com/en/blog/data/causal-inference-offline-campaign-analysis</link>
-      <description>Using Causal Inference for Offline Campaign Analysis Measurement (by Juan Orduz)</description>
-      <guid isPermaLink="true">https://careers.wolt.com/en/blog/data/causal-inference-offline-campaign-analysis</guid>
-      <pubDate>Fri, 20 Oct 2023 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

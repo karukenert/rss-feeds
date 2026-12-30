@@ -8,14 +8,15 @@ from feedgen.feed import FeedGenerator
 RAW_BASE = "https://raw.githubusercontent.com/karukenert/anthropic-rss-feed/main"
 SITE = "https://careers.wolt.com"
 API_URL = f"{SITE}/api/v1/blogs/paginated"
-CATEGORY = "tech"
+CATEGORIES = ["tech", "security", "engineering", "product", "talks", "design"]
 LIMIT = 50
 FEED_FILENAME = "wolt_tech_rss.xml"
 
 
 def fetch_posts():
-    """Fetch the latest posts in the category from the Wolt careers blog API"""
-    query = urllib.parse.urlencode({"offset": 0, "limit": LIMIT, "category": CATEGORY})
+    """Fetch the latest posts in any of CATEGORIES from the Wolt careers blog API"""
+    # Repeating the category parameter returns posts in any of the categories
+    query = urllib.parse.urlencode({"offset": 0, "limit": LIMIT, "category": CATEGORIES}, doseq=True)
     req = urllib.request.Request(f"{API_URL}?{query}", headers={"User-Agent": "Mozilla/5.0 (rss-feed-generator)"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         data = json.load(resp)
@@ -29,7 +30,7 @@ def fetch_posts():
                 continue
 
             if item.get("slug"):
-                category = (item.get("mainCategory") or {}).get("slug", CATEGORY)
+                category = (item.get("mainCategory") or {}).get("slug", CATEGORIES[0])
                 url = f"{SITE}/en/blog/{category}/{item['slug']}"
             elif item.get("url"):
                 # External posts (talks, videos, podcasts) link straight out
@@ -59,8 +60,9 @@ def generate_rss(articles):
     feed.title("Wolt Tech Blog")
     # feedgen uses the last link added as the channel <link>, so add self first
     feed.link(href=f"{RAW_BASE}/{FEED_FILENAME}", rel="self")
-    feed.link(href=f"{SITE}/en/blog?category={CATEGORY}", rel="alternate")
-    feed.description("Latest tech posts from the Wolt careers blog")
+    page_query = urllib.parse.urlencode({"category": CATEGORIES}, doseq=True)
+    feed.link(href=f"{SITE}/en/blog?{page_query}", rel="alternate")
+    feed.description(f"Latest posts from the Wolt careers blog ({', '.join(CATEGORIES)})")
     feed.language("en")
 
     for article in articles:
