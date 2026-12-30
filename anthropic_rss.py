@@ -4,7 +4,7 @@ from feedgen.feed import FeedGenerator
 from playwright.async_api import async_playwright
 from dateutil import parser as date_parser
 
-RAW_BASE = "https://raw.githubusercontent.com/karukenert/anthropic-rss-feed/main"
+RAW_BASE = "https://raw.githubusercontent.com/karukenert/rss-feeds/main"
 
 
 def parse_date(date_text):

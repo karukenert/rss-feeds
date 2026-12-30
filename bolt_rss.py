@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 
 from feedgen.feed import FeedGenerator
 
-RAW_BASE = "https://raw.githubusercontent.com/karukenert/anthropic-rss-feed/main"
+RAW_BASE = "https://raw.githubusercontent.com/karukenert/rss-feeds/main"
 SITE = "https://bolt.eu"
 BLOG_URL = f"{SITE}/en/blog/category/tech-at-bolt/"
 MAX_PAGES = 10

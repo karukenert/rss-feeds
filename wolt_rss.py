@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 
 from feedgen.feed import FeedGenerator
 
-RAW_BASE = "https://raw.githubusercontent.com/karukenert/anthropic-rss-feed/main"
+RAW_BASE = "https://raw.githubusercontent.com/karukenert/rss-feeds/main"
 SITE = "https://careers.wolt.com"
 API_URL = f"{SITE}/api/v1/blogs/paginated"
 CATEGORIES = ["tech", "security", "engineering", "product", "talks", "design"]
