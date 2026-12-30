@@ -40,11 +40,15 @@ jobs:
     - name: Generate Wolt tech RSS feed
       if: ${{ !cancelled() }}
       run: python wolt_rss.py
+
+    - name: Generate Bolt tech RSS feed
+      if: ${{ !cancelled() }}
+      run: python bolt_rss.py
       
     - name: Commit and push RSS feed
       if: ${{ !cancelled() }}
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add anthropic_news_rss.xml anthropic_engineering_rss.xml wolt_tech_rss.xml
+        git add anthropic_news_rss.xml anthropic_engineering_rss.xml wolt_tech_rss.xml bolt_tech_rss.xml
         git diff --staged --quiet || (git commit -m "Update RSS feed - $(date -u)" && git push)

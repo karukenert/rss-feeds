@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Bolt Tech Blog</title>
+    <link>https://bolt.eu/en/blog/category/tech-at-bolt/</link>
+    <description>Latest posts from Tech at Bolt</description>
+    <atom:link href="https://raw.githubusercontent.com/karukenert/anthropic-rss-feed/main/bolt_tech_rss.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 30 Dec 2026 20:51:10 +0000</lastBuildDate>
+    <item>
+      <title>Scaling GitHub actions pipelines</title>
+      <link>https://bolt.eu/en/blog/github-actions-pipelines/</link>
+      <description>Scaling GitHub actions pipelines</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/github-actions-pipelines/</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Design engineering at Bolt: shipping components with AI agents</title>
+      <link>https://bolt.eu/en/blog/design-engineering-at-bolt/</link>
+      <description>Design engineering at Bolt: shipping components with AI agents</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/design-engineering-at-bolt/</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Migrating 10 million monthly queries: How Bolt moved Looker from Presto to Databricks</title>
+      <link>https://bolt.eu/en/blog/migrating-looker-to-databricks/</link>
+      <description>Migrating 10 million monthly queries: How Bolt moved Looker from Presto to Databricks</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/migrating-looker-to-databricks/</guid>
+      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tracking payments at scale</title>
+      <link>https://bolt.eu/en/blog/tracking-payments-at-scale/</link>
+      <description>Tracking payments at scale</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/tracking-payments-at-scale/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Seeing the bigger picture with event storming</title>
+      <link>https://bolt.eu/en/blog/seeing-the-bigger-picture-with-event-storming/</link>
+      <description>Seeing the bigger picture with event storming</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/seeing-the-bigger-picture-with-event-storming/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scaling security testing: lessons from launching a public bug bounty at Bolt</title>
+      <link>https://bolt.eu/en/blog/scaling-security-testing-bolt-bug-bounty/</link>
+      <description>Scaling security testing: lessons from launching a public bug bounty at Bolt</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/scaling-security-testing-bolt-bug-bounty/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quasi-experiments in ads measurement</title>
+      <link>https://bolt.eu/en/blog/quasi-experiments-in-ads-measurement/</link>
+      <description>Quasi-experiments in ads measurement</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/quasi-experiments-in-ads-measurement/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mastering incrementality in ads: an introductory guide</title>
+      <link>https://bolt.eu/en/blog/mastering-incrementality-in-ads-an-introductory-guide/</link>
+      <description>Mastering incrementality in ads: an introductory guide</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/mastering-incrementality-in-ads-an-introductory-guide/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Managing all the variations of (dbt) metrics</title>
+      <link>https://bolt.eu/en/blog/managing-all-the-variations-of-dbt-metrics/</link>
+      <description>Managing all the variations of (dbt) metrics</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/managing-all-the-variations-of-dbt-metrics/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AAAAA Testing: How to make tests AI-friendly</title>
+      <link>https://bolt.eu/en/blog/how-to-make-tests-ai-friendly/</link>
+      <description>AAAAA Testing: How to make tests AI-friendly</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/how-to-make-tests-ai-friendly/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How data science is done at Bolt</title>
+      <link>https://bolt.eu/en/blog/how-data-science-is-done-at-bolt/</link>
+      <description>How data science is done at Bolt</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/how-data-science-is-done-at-bolt/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fraud checkpoints: from overengineering to simplicity — and where flexibility works</title>
+      <link>https://bolt.eu/en/blog/how-bolt-simplified-fraud-checkpoints/</link>
+      <description>Fraud checkpoints: from overengineering to simplicity — and where flexibility works</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/how-bolt-simplified-fraud-checkpoints/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Feature leading at Bolt: More than writing code</title>
+      <link>https://bolt.eu/en/blog/feature-leading-at-bolt/</link>
+      <description>Feature leading at Bolt: More than writing code</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/feature-leading-at-bolt/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exposing dbt models in Looker</title>
+      <link>https://bolt.eu/en/blog/exposing-dbt-models-in-looker/</link>
+      <description>Exposing dbt models in Looker</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/exposing-dbt-models-in-looker/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evolution of the user graph with company growth</title>
+      <link>https://bolt.eu/en/blog/evolving-user-graph-with-growth/</link>
+      <description>Evolution of the user graph with company growth</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/evolving-user-graph-with-growth/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The evolution of data caching in a high-traffic microservice architecture</title>
+      <link>https://bolt.eu/en/blog/evolution-of-microservice-caching/</link>
+      <description>The evolution of data caching in a high-traffic microservice architecture</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/evolution-of-microservice-caching/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Data Modelling with dbt (core)</title>
+      <link>https://bolt.eu/en/blog/data-modelling-with-dbt-core/</link>
+      <description>Data Modelling with dbt (core)</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/data-modelling-with-dbt-core/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dancing with fraudsters in the Age of AI</title>
+      <link>https://bolt.eu/en/blog/dancing-with-fraudsters-in-the-age-of-ai/</link>
+      <description>Dancing with fraudsters in the Age of AI</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/dancing-with-fraudsters-in-the-age-of-ai/</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI-prototyping: Reality check</title>
+      <link>https://bolt.eu/en/blog/ai-prototyping/</link>
+      <description>AI-prototyping: Reality check</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/ai-prototyping/</guid>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Finance ledger as a service: Rethinking aggregation engine</title>
+      <link>https://bolt.eu/en/blog/finance-ledger-as-a-service/</link>
+      <description>Finance ledger as a service: Rethinking aggregation engine</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/finance-ledger-as-a-service/</guid>
+      <pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Transforming Slack conversations into production-ready features with BACA at Bolt</title>
+      <link>https://bolt.eu/en/blog/scaling-engineering-with-autonomous-coding-agents/</link>
+      <description>Transforming Slack conversations into production-ready features with BACA at Bolt</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/scaling-engineering-with-autonomous-coding-agents/</guid>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Bolt engineers improve delivery address accuracy to reduce failed orders and "Where are you?" calls</title>
+      <link>https://bolt.eu/en/blog/how-bolt-engineers-improve-delivery-address-accuracy/</link>
+      <description>How Bolt engineers improve delivery address accuracy to reduce failed orders and "Where are you?" calls</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/how-bolt-engineers-improve-delivery-address-accuracy/</guid>
+      <pubDate>Tue, 16 Dec 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building a cross-platform design system</title>
+      <link>https://bolt.eu/en/blog/building-a-cross-platform-design-system/</link>
+      <description>Building a cross-platform design system</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/building-a-cross-platform-design-system/</guid>
+      <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to get hired as a software engineer at Bolt (+ sample interview questions)</title>
+      <link>https://bolt.eu/en/blog/bolt-software-engineer/</link>
+      <description>How to get hired as a software engineer at Bolt (+ sample interview questions)</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/bolt-software-engineer/</guid>
+      <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CUPED for switchback tests</title>
+      <link>https://bolt.eu/en/blog/cuped-for-switchback-tests/</link>
+      <description>CUPED for switchback tests</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/cuped-for-switchback-tests/</guid>
+      <pubDate>Wed, 04 Sep 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>When life gives you data, make science: meet our Data Science team</title>
+      <link>https://bolt.eu/en/blog/meet-data-science-team-at-bolt/</link>
+      <description>When life gives you data, make science: meet our Data Science team</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/meet-data-science-team-at-bolt/</guid>
+      <pubDate>Wed, 26 Jun 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why do we use Node.JS at Bolt</title>
+      <link>https://bolt.eu/en/blog/why-we-use-node-js/</link>
+      <description>Why do we use Node.JS at Bolt</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/why-we-use-node-js/</guid>
+      <pubDate>Tue, 11 Jun 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Using MetricFlow queries in dbt models</title>
+      <link>https://bolt.eu/en/blog/using-metricflow-queries-in-dbt-models/</link>
+      <description>Using MetricFlow queries in dbt models</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/using-metricflow-queries-in-dbt-models/</guid>
+      <pubDate>Tue, 11 Jun 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Better budgeting with Bayesian models: Bolt’s story with PyMC-Marketing</title>
+      <link>https://bolt.eu/en/blog/budgeting-with-bayesian-models-pymc-marketing/</link>
+      <description>Better budgeting with Bayesian models: Bolt’s story with PyMC-Marketing</description>
+      <guid isPermaLink="true">https://bolt.eu/en/blog/budgeting-with-bayesian-models-pymc-marketing/</guid>
+      <pubDate>Tue, 11 Jun 2024 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
