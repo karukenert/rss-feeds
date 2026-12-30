@@ -62,6 +62,7 @@ def generate_rss(articles):
     feed.link(href=f"{RAW_BASE}/{FEED_FILENAME}", rel="self")
     page_query = urllib.parse.urlencode({"category": CATEGORIES}, doseq=True)
     feed.link(href=f"{SITE}/en/blog?{page_query}", rel="alternate")
+    feed.image(url=f"{RAW_BASE}/icons/wolt.png", title="Wolt Tech Blog", link=f"{SITE}/en/blog?{page_query}", width="144", height="144")
     feed.description(f"Latest posts from the Wolt careers blog ({', '.join(CATEGORIES)})")
     feed.language("en")
 

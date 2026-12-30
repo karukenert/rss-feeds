@@ -2,11 +2,18 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Anthropic News</title>
-    <link>https://raw.githubusercontent.com/karukenert/rss-feeds/main/anthropic_news_rss.xml</link>
+    <link>https://www.anthropic.com/news</link>
     <description>Latest news and announcements from Anthropic</description>
     <atom:link href="https://raw.githubusercontent.com/karukenert/rss-feeds/main/anthropic_news_rss.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
+    <image>
+      <url>https://raw.githubusercontent.com/karukenert/rss-feeds/main/icons/anthropic.png</url>
+      <title>Anthropic News</title>
+      <link>https://www.anthropic.com/news</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
     <language>en</language>
     <lastBuildDate>Tue, 20 Oct 2026 16:32:36 +0000</lastBuildDate>
     <item>

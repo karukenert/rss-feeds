@@ -7,8 +7,15 @@
     <atom:link href="https://raw.githubusercontent.com/karukenert/rss-feeds/main/wolt_tech_rss.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
+    <image>
+      <url>https://raw.githubusercontent.com/karukenert/rss-feeds/main/icons/wolt.png</url>
+      <title>Wolt Tech Blog</title>
+      <link>https://careers.wolt.com/en/blog?category=tech&amp;category=security&amp;category=engineering&amp;category=product&amp;category=talks&amp;category=design</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:49:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:59:26 +0000</lastBuildDate>
     <item>
       <title>Source Maps in Production: Secure Debugging on Wolt.com</title>
       <link>https://careers.wolt.com/en/blog/tech/source-maps-in-production</link>

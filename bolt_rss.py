@@ -91,6 +91,7 @@ def generate_rss(articles):
     # feedgen uses the last link added as the channel <link>, so add self first
     feed.link(href=f"{RAW_BASE}/{FEED_FILENAME}", rel="self")
     feed.link(href=BLOG_URL, rel="alternate")
+    feed.image(url=f"{RAW_BASE}/icons/bolt.png", title="Bolt Tech Blog", link=BLOG_URL, width="144", height="144")
     feed.description("Latest posts from Tech at Bolt")
     feed.language("en")
 

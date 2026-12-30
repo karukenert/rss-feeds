@@ -135,9 +135,11 @@ async def fetch_engineering(page):
 def generate_rss(articles, title, description, page_url, feed_filename):
     feed = FeedGenerator()
     feed.title(title)
-    feed.link(href=page_url, rel='alternate')
+    # feedgen uses the last link added as the channel <link>, so add self first
     feed.link(href=f"{RAW_BASE}/{feed_filename}", rel='self')
+    feed.link(href=page_url, rel='alternate')
     feed.description(description)
+    feed.image(url=f"{RAW_BASE}/icons/anthropic.png", title=title, link=page_url, width='144', height='144')
     feed.language('en')
 
     for article in articles:
