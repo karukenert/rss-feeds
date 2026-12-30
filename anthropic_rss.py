@@ -20,114 +20,41 @@ def parse_date(date_text):
         return datetime.now(timezone.utc)
 
 
-async def fetch_news(page):
-    """Scrape articles from anthropic.com/news"""
-    await page.goto("https://www.anthropic.com/news")
-    await page.wait_for_selector("[class*='PublicationList'][class*='listItem']")
+# Each post on /news and /engineering is an <article> (featured tiles, engineering
+# cards) or an <li data-listing-row> (news list) holding an <h3> title, a link and
+# a <time>. Class names are build hashes, so match on structure instead.
+EXTRACT_POSTS_JS = """
+() => [...document.querySelectorAll('main article, main li[data-listing-row]')].map(el => {
+    const h3 = el.querySelector('h3');
+    const time = el.querySelector('time');
+    const link = h3 && (h3.closest('a[href]') || h3.querySelector('a[href]'));
+    if (!link || !time) return null;
+    return {title: h3.textContent.trim(), href: link.getAttribute('href'), date: time.textContent.trim()};
+}).filter(Boolean)
+"""
+
+
+async def fetch_listing(page, url, label):
+    """Scrape post title, URL and date from an anthropic.com listing page"""
+    await page.goto(url)
+    await page.wait_for_selector("main [data-listing-row] time", state="attached")
 
     seen_urls = set()
     articles = []
-
-    # Featured grid: main item
-    featured_main = await page.query_selector("[class*='FeaturedGrid'][class*='content']")
-    if featured_main:
+    for post in await page.evaluate(EXTRACT_POSTS_JS):
         try:
-            title_el = await featured_main.query_selector("h2")
-            date_el = await featured_main.query_selector("time")
-            href = await featured_main.get_attribute("href")
-            if title_el and date_el and href:
-                title = (await title_el.text_content()).strip()
-                date_text = (await date_el.text_content()).strip()
-                url = href if href.startswith("http") else f"https://www.anthropic.com{href}"
-                seen_urls.add(url)
-                articles.append({'title': title, 'url': url, 'date': parse_date(date_text)})
-                print(f"[news] Found (featured): {title} - {date_text}")
-        except Exception as e:
-            print(f"[news] Error processing featured main item: {e}")
-
-    # Featured grid: side items
-    for item in await page.query_selector_all("[class*='FeaturedGrid'][class*='sideLink']"):
-        try:
-            title_el = await item.query_selector("[class*='title']")
-            date_el = await item.query_selector("time")
-            href = await item.get_attribute("href")
-            if title_el and date_el and href:
-                title = (await title_el.text_content()).strip()
-                date_text = (await date_el.text_content()).strip()
-                url = href if href.startswith("http") else f"https://www.anthropic.com{href}"
-                if url not in seen_urls:
-                    seen_urls.add(url)
-                    articles.append({'title': title, 'url': url, 'date': parse_date(date_text)})
-                    print(f"[news] Found (featured): {title} - {date_text}")
-        except Exception as e:
-            print(f"[news] Error processing featured side item: {e}")
-
-    # Publication list
-    for item in await page.query_selector_all("[class*='PublicationList'][class*='listItem']"):
-        try:
-            title_el = await item.query_selector("[class*='title']")
-            date_el = await item.query_selector("time")
-            href = await item.get_attribute("href")
-            if title_el and date_el and href:
-                title = (await title_el.text_content()).strip()
-                date_text = (await date_el.text_content()).strip()
-                url = href if href.startswith("http") else f"https://www.anthropic.com{href}"
-                if url not in seen_urls:
-                    seen_urls.add(url)
-                    articles.append({'title': title, 'url': url, 'date': parse_date(date_text)})
-                    print(f"[news] Found: {title} - {date_text}")
-        except Exception as e:
-            print(f"[news] Error processing list item: {e}")
-
-    articles.sort(key=lambda x: x['date'], reverse=True)
-    return articles
-
-
-async def fetch_engineering(page):
-    """Scrape articles from anthropic.com/engineering"""
-    await page.goto("https://www.anthropic.com/engineering")
-    await page.wait_for_selector("[class*='ArticleList'][class*='article']")
-
-    seen_urls = set()
-    articles = []
-
-    for item in await page.query_selector_all("[class*='ArticleList'][class*='article']"):
-        try:
-            link = await item.query_selector("a[class*='cardLink']")
-            if not link:
+            href = post['href']
+            post_url = href if href.startswith("http") else f"https://www.anthropic.com{href}"
+            if post_url in seen_urls:
                 continue
-            href = await link.get_attribute("href")
-            url = href if href.startswith("http") else f"https://www.anthropic.com{href}"
-            if url in seen_urls:
-                continue
-            seen_urls.add(url)
-
-            content = await item.query_selector("[class*='content']")
-            if not content:
-                continue
-
-            # Featured items use h2, regular items use h3
-            title_el = await content.query_selector("h2")
-            if not title_el:
-                title_el = await content.query_selector("h3")
-            if not title_el:
-                continue
-            title = (await title_el.text_content()).strip()
-
-            date_el = await content.query_selector("[class*='date']")
-            if date_el:
-                date_text = (await date_el.text_content()).strip()
-                date = parse_date(date_text)
-                print(f"[engineering] Found: {title} - {date_text}")
-            else:
-                # Featured item has no date displayed
-                date = datetime.now(timezone.utc)
-                print(f"[engineering] Found (featured, no date): {title}")
-
-            articles.append({'title': title, 'url': url, 'date': date})
+            seen_urls.add(post_url)
+            articles.append({'title': post['title'], 'url': post_url, 'date': parse_date(post['date'])})
+            print(f"[{label}] Found: {post['title']} - {post['date']}")
         except Exception as e:
-            print(f"[engineering] Error processing article: {e}")
+            print(f"[{label}] Error processing post {post}: {e}")
 
+    if not articles:
+        raise RuntimeError(f"No posts found on {url}")
     articles.sort(key=lambda x: x['date'], reverse=True)
     return articles
 
@@ -158,8 +85,8 @@ async def main():
         browser = await p.chromium.launch(headless=True)
         page = await browser.new_page()
 
-        news_articles = await fetch_news(page)
-        eng_articles = await fetch_engineering(page)
+        news_articles = await fetch_listing(page, "https://www.anthropic.com/news", "news")
+        eng_articles = await fetch_listing(page, "https://www.anthropic.com/engineering", "engineering")
 
         await browser.close()
 
